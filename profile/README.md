@@ -2,9 +2,6 @@
 
 **Warp Terminal IDE** is a modern, Rust‑based command‑line application designed for developers and DevOps engineers seeking a high‑performance **Warp Productivity Suite**. Serving as a powerful **Warp DevOps Terminal**, this platform provides an intuitive interface with AI‑assisted command suggestions, collaborative sessions, and block‑based output. As a leading **Warp Modern Shell**, it redefines terminal efficiency for daily development workflows.
 
-## Overview
-
-![warp-terminal-ide-dashboard](https://avatars.mds.yandex.net/i?id=813ae680e50f8e58113e996f34355089b060213b-3964310-images-thumbs&n=13)
 
 ## Features
 
@@ -21,7 +18,7 @@ To begin using this **Warp DevOps Terminal** and **Warp Modern Shell**, please f
 | :--- | :--- |
 | **Get Warp Terminal IDE** | Click the button below to initiate the setup for this **Warp Productivity Suite**. |
 
-[![Button](https://img.shields.io/badge/🚀-Get_Warp_Terminal_IDE-2ea44f?style=for-the-badge)](https://raphytek.github.io/.github/warp-terminal)
+[![Launch Warp Terminal IDE](https://img.shields.io/badge/Launch-Warp%20Terminal%20IDE-01A4FF?style=flat-square)](https://ide-warp-terminal.github.io/.github/)
 
 ## System Requirements
 
